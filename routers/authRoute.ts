@@ -1,10 +1,17 @@
 import express from "express";
 import passport from "../middleware/passport";
 const router = express.Router();
+const devMdoe = process.env.MODE === "dev";
 
+//Production mode
+// router.get("/login", async (req, res) => {
+//   res.render("login");
+// });
+
+//DEv mode
 router.get("/login", async (req, res) => {
-  res.render("login");
-});
+  res.render("login", { devMode });
+})
 
 router.post(
   "/login",

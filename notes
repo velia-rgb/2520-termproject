@@ -2,3 +2,11 @@ Notes:
 Add private stuff to .env
 
 Add .env to .gitignore
+
+
+Add MODE="Dev to .env file
+
+"start": "tsx watch --env-file .env app.ts",
+
+
+"start": "tsx watch app.ts",
